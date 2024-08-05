@@ -1,6 +1,6 @@
 Welcome to the puyomist wiki!
 
-## 用語
+## 用語定義
 
 | 用語 | 説明 |
 | --- | --- |
